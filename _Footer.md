@@ -1,1 +1,1 @@
-©AOS Inc.
+Aelecs™
